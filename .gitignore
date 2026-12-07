@@ -1,0 +1,11 @@
+.env
+state.db
+state.db-*
+*.db
+digests/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+litpipe.log

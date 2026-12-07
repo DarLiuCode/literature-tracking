@@ -1,0 +1,38 @@
+# litpipe configuration. Every field is documented in README.md.
+zotero:
+  inbox_collection: "Inbox"        # top-level; one subcollection per area is created automatically
+embedding:
+  model: "BAAI/bge-small-en-v1.5"
+  recency_half_life_days: 365      # newer library items weigh more in the area profile
+ranking:
+  top_k: 5                         # score = mean of top-k cosine similarities to area items
+  keyword_boost: 0.05              # added per matched must-have keyword, capped
+  keyword_boost_cap: 0.15
+  threshold: 0.55                  # tune after first dry run
+  max_per_area_per_run: 25
+llm:
+  enabled: false
+  model: "claude-sonnet-5-5"
+sources:
+  arxiv:
+    enabled: true
+    max_results: 500               # per area per run
+  openalex:
+    enabled: true
+    max_results: 500               # per area per run, per query
+state_path: "state.db"
+digest_dir: "digests"
+areas:
+  - name: "Contact-aware NMPC"
+    collection: "Contact-aware NMPC"      # existing Zotero collection name or path
+    arxiv_categories: [cs.RO, eess.SY, math.OC]
+    keywords: ["nonlinear model predictive control", "contact-aware", "aerial manipulation"]
+    must_have_any: ["manipulation", "contact", "NMPC"]
+    seed_dois: []                          # optional; used for OpenAlex "cited by new works" search
+    lookback_days: 7
+  - name: "INDI control"
+    collection: "INDI control"
+    arxiv_categories: [cs.RO, eess.SY]
+    keywords: ["incremental nonlinear dynamic inversion", "INDI", "quadrotor control"]
+    seed_dois: []
+    lookback_days: 7

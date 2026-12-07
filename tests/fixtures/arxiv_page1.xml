@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/BJc9pf7hcavM8kXqG7WPUgT4QPk</id>
+  <title>arXiv Query: search_query=(cat:cs.RO OR cat:eess.SY) AND (all:"model predictive control" OR all:"aerial manipulation") AND submittedDate:"202611250000 TO 202612012359"&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-12-07T12:56:14Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=(cat:cs.RO+OR+cat:eess.SY)+AND+((all:%22model+predictive+control%22+OR+all:%22aerial+manipulation%22)+AND+submittedDate:%22202611250000+TO+202612012359%22)&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>25</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.02814v1</id>
+    <title>Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue</title>
+    <updated>2026-12-01T21:46:51Z</updated>
+    <link href="https://arxiv.org/abs/2612.02814v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.02814v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inherently sequential: a response that appears preferable in isolation, such as a confident answer to an ambiguous request, may lead to a worse conversational outcome than a seemingly less helpful response, such as a clarifying question. We propose imagined-conversation planning, an inference-time method that couples a preference oracle, an LLM-based user simulator, and a conversation-level value function. For each candidate response, the model imagines how the conversation would unfold over $H$ assistant-user exchanges, evaluates the resulting trajectories using turn-level preference rewards, a terminal conversation score, or their combination, and selects the candidate with the highest estimated objective, inspired by the principles of model predictive control. We use a preference reward defined relative to a fixed reference policy to avoid the degeneracy of comparing a policy against its own samples. We also discuss gradient-based local policy adaptation as an extension and examine the challenges of differentiating through discrete rollouts. We evaluate the resulting conversations on PRISM and ColBench, using multiple LLM-based evaluators to compare the three planning objectives against direct sampling and Best-of-$K$ selection. Our preliminary results highlight the potential of conversational lookahead to improve response selection and suggest that the effectiveness of inference-time planning depends on the choice of planning objective.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T21:46:51Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Fatemeh Fardno</name>
+    </author>
+    <author>
+      <name>Vishesh Prasad</name>
+    </author>
+    <author>
+      <name>Arindam Banerjee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.02137v1</id>
+    <title>Model Predictive Control with Spatial Semantic Pointers</title>
+    <updated>2026-12-01T16:14:57Z</updated>
+    <link href="https://arxiv.org/abs/2612.02137v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.02137v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Model-predictive control (MPC) requires repeated path integral evaluation, which is computationally expensive and difficult to parallelize on conventional hardware. Prior neuromorphic approaches to MPC accelerate the optimization step directly, but remain limited to convex, quadratic cost functions. Vector symbolic algebras (VSAs) provide a structured, high-dimensional representation that linearizes cost evaluation into a single inner product, replacing sequential trajectory integration with a learned linear map. Candidate trajectory evaluation is trivially batched in VSA space, reducing to a single matrix-vector product. We demonstrate that both the trajectory prediction and cost evaluation can be expressed in VSA space using a neural network, achieving a $1.5$--$1.9\times$ speedup over forward-simulation when candidates are evaluated sequentially and a $4.0$--$7.3\times$ speedup over an equally batched forward simulation pipeline on a GPU, at a measurable cost in control quality, tested on pendulum and skid-steer navigation tasks. Our representation is algebraically structured, interpretable, and, because it is a neurosymbolic technique, naturally maps onto neuromorphic hardware, where parallel execution is expected to yield substantial further gains.</summary>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T16:14:57Z</published>
+    <arxiv:primary_category term="cs.NE"/>
+    <author>
+      <name>Jens Egholm Pedersen</name>
+    </author>
+    <author>
+      <name>Graeme Damberger</name>
+    </author>
+    <author>
+      <name>Chris Eliasmith</name>
+    </author>
+    <author>
+      <name>Peter Michael Furlong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.01869v1</id>
+    <title>Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning</title>
+    <updated>2026-12-01T14:13:27Z</updated>
+    <link href="https://arxiv.org/abs/2612.01869v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.01869v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task. We extend LeWorldModel (LeWM) to plan toward sets of successful outcomes by separating predictive representations from goal-specific cost evaluation. We freeze the encoder and action-conditioned latent dynamics and learn a goal projector, used as either a linear map or a nonlinear network. The distance between a projected latent vector and the mean of projected goal examples defines the planning cost. Training combines compactness of successful examples with distribution regularization, temporal ordering along goal-reaching trajectories, and preferences for demonstrated action sequences over corrupted alternatives. The resulting cost integrates naturally into the existing latent model-predictive-control procedure without modifying the world model. Across three world-model seeds, the nonlinear projector achieves mean success rates of $90.8\%$, $100.0\%$, and $52.3\%$ on Push-T, Two-Rooms, and OGBench-Cube, respectively. It surpasses both single-goal-image LeWorldModel planning and latent 1-nearest-neighbor goal-set planning, improving over the latter by $15.2$, $26.7$, and $10.0$ percentage points under the same evaluation protocol. These results support learning task-specific planning costs while preserving a shared predictive representation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T14:13:27Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Marc Höftmann</name>
+    </author>
+    <author>
+      <name>Jan Robine</name>
+    </author>
+    <author>
+      <name>Stefan Harmeling</name>
+    </author>
+  </entry>
+</feed>

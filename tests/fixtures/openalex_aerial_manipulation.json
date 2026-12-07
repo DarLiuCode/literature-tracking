@@ -1,0 +1,2341 @@
+{
+ "meta": {
+  "count": 3,
+  "db_response_time_ms": 16,
+  "page": null,
+  "per_page": 25,
+  "next_cursor": "IlsxLjM0NDc2MzksIDE3ODgyMjA4MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNzIzODgyMTU2MSddIg==",
+  "groups_count": null,
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W7213909832",
+   "doi": "https://doi.org/10.14313/jamris-2026-043",
+   "title": "Fast Aerial Manipulation of a Varying Payload",
+   "publication_year": 2026,
+   "publication_date": "2026-09-21",
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5069387478",
+      "display_name": "Tariel Simonyan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7519-8558",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7519-8558"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I191043459",
+       "display_name": "National Polytechnic University of Armenia",
+       "ror": "https://ror.org/007b9cn27",
+       "country_code": "AM",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I191043459"
+       ]
+      }
+     ],
+     "countries": [
+      "AM"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Tariel Simonyan",
+     "raw_affiliation_strings": [
+      "National Polytechnic University of Armenia"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0001-7519-8558",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National Polytechnic University of Armenia",
+       "institution_ids": [
+        "https://openalex.org/I191043459"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5001213070",
+      "display_name": "Oleg N. Gasparyan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-2062-4147",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-2062-4147"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I191043459",
+       "display_name": "National Polytechnic University of Armenia",
+       "ror": "https://ror.org/007b9cn27",
+       "country_code": "AM",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I191043459"
+       ]
+      }
+     ],
+     "countries": [
+      "AM"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Oleg Gasparyan",
+     "raw_affiliation_strings": [
+      "National Polytechnic University of Armenia"
+     ],
+     "raw_orcid": "https://orcid.org/0000-0003-2062-4147",
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National Polytechnic University of Armenia",
+       "institution_ids": [
+        "https://openalex.org/I191043459"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.14313/jamris-2026-043",
+    "doi": "https://doi.org/10.14313/jamris-2026-043",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.14313/jamris-2026-043",
+    "pdf_url": "https://www.jamris.org/index.php/JAMRIS/article/download/2034/868",
+    "source": {
+     "id": "https://openalex.org/S4210195376",
+     "display_name": "Journal of Automation Mobile Robotics & Intelligent Systems",
+     "issn_l": "2080-2145",
+     "issn": [
+      "2080-2145",
+      "1897-8649"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "erih-plus",
+      "poland-70",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4404682543",
+     "host_organization_name": "PIAP - Industrial Research Institute for Automation and Measurements",
+     "host_organization_lineage": [
+      "https://openalex.org/P4404682543"
+     ],
+     "host_organization_lineage_names": [
+      "PIAP - Industrial Research Institute for Automation and Measurements"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Journal of Automation, Mobile Robotics and Intelligent Systems",
+    "raw_type": "journal-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.14313/jamris-2026-043",
+     "doi": "https://doi.org/10.14313/jamris-2026-043",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.14313/jamris-2026-043",
+     "pdf_url": "https://www.jamris.org/index.php/JAMRIS/article/download/2034/868",
+     "source": {
+      "id": "https://openalex.org/S4210195376",
+      "display_name": "Journal of Automation Mobile Robotics & Intelligent Systems",
+      "issn_l": "2080-2145",
+      "issn": [
+       "2080-2145",
+       "1897-8649"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "erih-plus",
+       "poland-70",
+       "russia-white-list-3"
+      ],
+      "host_organization": "https://openalex.org/P4404682543",
+      "host_organization_name": "PIAP - Industrial Research Institute for Automation and Measurements",
+      "host_organization_lineage": [
+       "https://openalex.org/P4404682543"
+      ],
+      "host_organization_lineage_names": [
+       "PIAP - Industrial Research Institute for Automation and Measurements"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Automation, Mobile Robotics and Intelligent Systems",
+     "raw_type": "journal-article"
+    },
+    {
+     "id": "doi:10.20944/preprints202605.0750.v1",
+     "doi": "https://doi.org/10.20944/preprints202605.0750.v1",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.20944/preprints202605.0750.v1",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S6309402219",
+      "display_name": "Preprints.org",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310310987",
+      "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310310987"
+      ],
+      "host_organization_lineage_names": [
+       "Multidisciplinary Digital Publishing Institute"
+      ],
+      "type": "repository"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "posted-content"
+    }
+   ],
+   "type": "article",
+   "abstract_inverted_index": {
+    "This": [
+     0,
+     123
+    ],
+    "paper": [
+     1
+    ],
+    "addresses": [
+     2
+    ],
+    "the": [
+     3,
+     29,
+     50,
+     71,
+     134,
+     143,
+     157,
+     162
+    ],
+    "robust": [
+     4,
+     112
+    ],
+    "trajectory": [
+     5
+    ],
+    "tracking": [
+     6,
+     149
+    ],
+    "problem": [
+     7
+    ],
+    "of": [
+     8,
+     24,
+     36,
+     94,
+     161
+    ],
+    "an": [
+     9,
+     59
+    ],
+    "Unmanned": [
+     10
+    ],
+    "Aerial": [
+     11
+    ],
+    "Vehicle": [
+     12
+    ],
+    "(UAV)": [
+     13
+    ],
+    "equipped": [
+     14
+    ],
+    "with": [
+     15,
+     80
+    ],
+    "a": [
+     16,
+     43,
+     76,
+     92,
+     110,
+     118,
+     128
+    ],
+    "2-DOF": [
+     17
+    ],
+    "manipulator,": [
+     18
+    ],
+    "designed": [
+     19,
+     116
+    ],
+    "for": [
+     20,
+     136
+    ],
+    "fast": [
+     21,
+     151
+    ],
+    "aerial": [
+     22
+    ],
+    "manipulation": [
+     23
+    ],
+    "varying": [
+     25
+    ],
+    "payloads.": [
+     26
+    ],
+    "To": [
+     27
+    ],
+    "overcome": [
+     28
+    ],
+    "high": [
+     30
+    ],
+    "computational": [
+     31,
+     51
+    ],
+    "cost": [
+     32
+    ],
+    "and": [
+     33,
+     91,
+     153,
+     159
+    ],
+    "adaptability": [
+     34,
+     160
+    ],
+    "limitations": [
+     35
+    ],
+    "traditional": [
+     37
+    ],
+    "model-based": [
+     38
+    ],
+    "controllers,": [
+     39
+    ],
+    "this": [
+     40
+    ],
+    "work": [
+     41
+    ],
+    "introduces": [
+     42
+    ],
+    "novel": [
+     44
+    ],
+    "hybrid": [
+     45
+    ],
+    "gain-scheduling": [
+     46
+    ],
+    "framework": [
+     47,
+     124
+    ],
+    "that": [
+     48
+    ],
+    "shifts": [
+     49
+    ],
+    "complexity": [
+     52
+    ],
+    "to": [
+     53,
+     132,
+     146
+    ],
+    "pre-flight": [
+     54
+    ],
+    "phase.": [
+     55
+    ],
+    "The": [
+     56,
+     84
+    ],
+    "approach": [
+     57
+    ],
+    "utilizes": [
+     58
+    ],
+    "approximate": [
+     60
+    ],
+    "inverse": [
+     61
+    ],
+    "dynamics": [
+     62
+    ],
+    "linearization,": [
+     63
+    ],
+    "based": [
+     64
+    ],
+    "on": [
+     65
+    ],
+    "fixed": [
+     66
+    ],
+    "nominal": [
+     67
+    ],
+    "models,": [
+     68
+    ],
+    "which": [
+     69
+    ],
+    "transforms": [
+     70
+    ],
+    "complex": [
+     72
+    ],
+    "nonlinear": [
+     73
+    ],
+    "system": [
+     74
+    ],
+    "into": [
+     75,
+     99
+    ],
+    "simple": [
+     77
+    ],
+    "linear": [
+     78
+    ],
+    "plant": [
+     79
+    ],
+    "bounded,": [
+     81
+    ],
+    "structured": [
+     82
+    ],
+    "uncertainties.": [
+     83
+    ],
+    "entire": [
+     85
+    ],
+    "configuration": [
+     86
+    ],
+    "space,": [
+     87
+    ],
+    "including": [
+     88
+    ],
+    "manipulator": [
+     89
+    ],
+    "states": [
+     90
+    ],
+    "range": [
+     93
+    ],
+    "payload": [
+     95,
+     154
+    ],
+    "properties,": [
+     96
+    ],
+    "is": [
+     97,
+     115
+    ],
+    "partitioned": [
+     98
+    ],
+    "dynamically": [
+     100
+    ],
+    "similar": [
+     101
+    ],
+    "regions": [
+     102
+    ],
+    "using": [
+     103,
+     117
+    ],
+    "K-Means": [
+     104
+    ],
+    "clustering.": [
+     105
+    ],
+    "For": [
+     106
+    ],
+    "each": [
+     107
+    ],
+    "local": [
+     108
+    ],
+    "region,": [
+     109
+    ],
+    "dedicated": [
+     111
+    ],
+    "PD": [
+     113
+    ],
+    "controller": [
+     114
+    ],
+    "multi-objective": [
+     119
+    ],
+    "Genetic": [
+     120
+    ],
+    "Algorithm": [
+     121
+    ],
+    "(GA).": [
+     122
+    ],
+    "also": [
+     125
+    ],
+    "successfully": [
+     126
+    ],
+    "implements": [
+     127
+    ],
+    "gain": [
+     129
+    ],
+    "interpolation": [
+     130
+    ],
+    "technique": [
+     131
+    ],
+    "mitigate": [
+     133
+    ],
+    "potential": [
+     135
+    ],
+    "abrupt": [
+     137
+    ],
+    "control": [
+     138
+    ],
+    "actions.": [
+     139
+    ],
+    "Simulation": [
+     140
+    ],
+    "results": [
+     141
+    ],
+    "validate": [
+     142
+    ],
+    "controller\u2019s": [
+     144
+    ],
+    "ability": [
+     145
+    ],
+    "maintain": [
+     147
+    ],
+    "high-precision": [
+     148
+    ],
+    "during": [
+     150
+    ],
+    "maneuvers": [
+     152
+    ],
+    "switching,": [
+     155
+    ],
+    "confirming": [
+     156
+    ],
+    "robustness": [
+     158
+    ],
+    "offline-tuned": [
+     163
+    ],
+    "design.": [
+     164
+    ]
+   },
+   "is_paratext": false
+  },
+  {
+   "id": "https://openalex.org/W7126221431",
+   "doi": "https://doi.org/10.48550/arxiv.2601.21602",
+   "title": "AIR-VLA: Vision-Language-Action Systems for Aerial Manipulation",
+   "publication_year": 2026,
+   "publication_date": "2026-09-29",
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5124334005",
+      "display_name": "Jianli Sun",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I19820366",
+       "display_name": "Chinese Academy of Sciences",
+       "ror": "https://ror.org/034t30j35",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I19820366"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210112150",
+       "display_name": "Institute of Automation",
+       "ror": "https://ror.org/022c3hy66",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Sun, Jianli",
+     "raw_affiliation_strings": [
+      "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China",
+       "institution_ids": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5112113074",
+      "display_name": "Bin Tian",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1050-1282",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1050-1282"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I19820366",
+       "display_name": "Chinese Academy of Sciences",
+       "ror": "https://ror.org/034t30j35",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I19820366"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210112150",
+       "display_name": "Institute of Automation",
+       "ror": "https://ror.org/022c3hy66",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Tian, Bin",
+     "raw_affiliation_strings": [
+      "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China",
+       "institution_ids": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5124440167",
+      "display_name": "Qiyao Zhang",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0004-2365-0177",
+      "observed_orcids": [
+       "https://orcid.org/0009-0004-2365-0177"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I125839683",
+       "display_name": "Beijing Institute of Technology",
+       "ror": "https://ror.org/01skt4w74",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I125839683",
+        "https://openalex.org/I890469752"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhang, Qiyao",
+     "raw_affiliation_strings": [
+      "School of Automation , Beijing Institute of Technology , Beijing 100081 , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "School of Automation , Beijing Institute of Technology , Beijing 100081 , China",
+       "institution_ids": [
+        "https://openalex.org/I125839683"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100331607",
+      "display_name": "Cong Li",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-6894-971X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-6894-971X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210149102",
+       "display_name": "Sanya University",
+       "ror": "https://ror.org/04fa2qd52",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I4210149102"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Li, Chengxiang",
+     "raw_affiliation_strings": [
+      "school of information and in- telligent engineering , University of Sanya , Sanya 572000 , Hainan Province , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "school of information and in- telligent engineering , University of Sanya , Sanya 572000 , Hainan Province , China",
+       "institution_ids": [
+        "https://openalex.org/I4210149102"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5124392954",
+      "display_name": "Zihan Song",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I16609230",
+       "display_name": "Hunan University",
+       "ror": "https://ror.org/05htk5m33",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I16609230"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Song, Zihan",
+     "raw_affiliation_strings": [
+      "school of Mechanical and Vehicle Engineer- ing , Hunan University , Changsha 410082 , Hunan Province , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "school of Mechanical and Vehicle Engineer- ing , Hunan University , Changsha 410082 , Hunan Province , China",
+       "institution_ids": [
+        "https://openalex.org/I16609230"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5092340635",
+      "display_name": "Zhiyong Cui",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-5780-4312",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-5780-4312"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I82880672",
+       "display_name": "Beihang University",
+       "ror": "https://ror.org/00wk2mp56",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I82880672"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Cui, Zhiyong",
+     "raw_affiliation_strings": [
+      "State Key Lab of Intelligent Transportation Systems , School of Transportation Science and Engineering , Beihang University. Cor"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "State Key Lab of Intelligent Transportation Systems , School of Transportation Science and Engineering , Beihang University. Cor",
+       "institution_ids": [
+        "https://openalex.org/I82880672"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5112239296",
+      "display_name": "Yisheng L.V.",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-7565-4979",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-7565-4979"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I19820366",
+       "display_name": "Chinese Academy of Sciences",
+       "ror": "https://ror.org/034t30j35",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I19820366"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210112150",
+       "display_name": "Institute of Automation",
+       "ror": "https://ror.org/022c3hy66",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Lv, Yisheng",
+     "raw_affiliation_strings": [
+      "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China",
+       "institution_ids": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5115594196",
+      "display_name": "Yonglin Tian",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0005-4035-7332",
+      "observed_orcids": [
+       "https://orcid.org/0009-0005-4035-7332"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I19820366",
+       "display_name": "Chinese Academy of Sciences",
+       "ror": "https://ror.org/034t30j35",
+       "country_code": "CN",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I19820366"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I4210112150",
+       "display_name": "Institute of Automation",
+       "ror": "https://ror.org/022c3hy66",
+       "country_code": "CN",
+       "type": "facility",
+       "lineage": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Tian, Yonglin",
+     "raw_affiliation_strings": [
+      "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "the Institute of Automation , Chinese Academy of Sciences , Beijing 100190 , China",
+       "institution_ids": [
+        "https://openalex.org/I19820366",
+        "https://openalex.org/I4210112150"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:proceedings.mlr.press:v306/sun26an",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://proceedings.mlr.press/v306/sun26an.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sun26an/sun26an.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306419644",
+     "display_name": "International Conference on Machine Learning",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 43rd International Conference on Machine Learning",
+    "raw_type": "info:eu-repo/semantics/conferenceObject"
+   },
+   "locations": [
+    {
+     "id": "pmh:oai:proceedings.mlr.press:v306/sun26an",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://proceedings.mlr.press/v306/sun26an.html",
+     "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sun26an/sun26an.pdf",
+     "source": {
+      "id": "https://openalex.org/S4306419644",
+      "display_name": "International Conference on Machine Learning",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Proceedings of the 43rd International Conference on Machine Learning",
+     "raw_type": "info:eu-repo/semantics/conferenceObject"
+    },
+    {
+     "id": "pmh:oai:arXiv.org:2601.21602",
+     "doi": "https://doi.org/10.48550/arxiv.2601.21602",
+     "is_oa": true,
+     "landing_page_url": "http://arxiv.org/abs/2601.21602",
+     "pdf_url": "https://arxiv.org/pdf/2601.21602",
+     "source": {
+      "id": "https://openalex.org/S4306400194",
+      "display_name": "arXiv",
+      "issn_l": "2331-8422",
+      "issn": [
+       "2331-8422"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I4402554005",
+      "host_organization_name": "arXiv",
+      "host_organization_lineage": [
+       "https://openalex.org/I4402554005"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": "text"
+    }
+   ],
+   "type": "conference-paper",
+   "abstract_inverted_index": {
+    "While": [
+     0
+    ],
+    "Vision-Language-Action": [
+     1
+    ],
+    "(VLA)": [
+     2
+    ],
+    "models": [
+     3,
+     115,
+     150
+    ],
+    "have": [
+     4
+    ],
+    "achieved": [
+     5
+    ],
+    "remarkable": [
+     6
+    ],
+    "success": [
+     7
+    ],
+    "in": [
+     8,
+     170
+    ],
+    "ground-based": [
+     9
+    ],
+    "embodied": [
+     10
+    ],
+    "intelligence,": [
+     11
+    ],
+    "their": [
+     12
+    ],
+    "application": [
+     13
+    ],
+    "to": [
+     14,
+     51,
+     131,
+     140
+    ],
+    "Aerial": [
+     15
+    ],
+    "Manipulation": [
+     16
+    ],
+    "Systems": [
+     17
+    ],
+    "(AMS)": [
+     18
+    ],
+    "remains": [
+     19
+    ],
+    "a": [
+     20,
+     80,
+     86,
+     161
+    ],
+    "largely": [
+     21
+    ],
+    "unexplored": [
+     22
+    ],
+    "frontier.": [
+     23
+    ],
+    "The": [
+     24,
+     174
+    ],
+    "inherent": [
+     25
+    ],
+    "characteristics": [
+     26
+    ],
+    "of": [
+     27,
+     45,
+     127,
+     148,
+     176
+    ],
+    "AMS,": [
+     28
+    ],
+    "including": [
+     29
+    ],
+    "floating-base": [
+     30
+    ],
+    "dynamics,": [
+     31
+    ],
+    "strong": [
+     32
+    ],
+    "coupling": [
+     33
+    ],
+    "between": [
+     34
+    ],
+    "the": [
+     35,
+     38,
+     41,
+     69,
+     125,
+     144
+    ],
+    "UAV": [
+     36,
+     152
+    ],
+    "and": [
+     37,
+     40,
+     84,
+     104,
+     116,
+     146,
+     156,
+     164
+    ],
+    "manipulator,": [
+     39
+    ],
+    "multi-step,": [
+     42
+    ],
+    "long-horizon": [
+     43,
+     105
+    ],
+    "nature": [
+     44
+    ],
+    "operational": [
+     46
+    ],
+    "tasks,": [
+     47,
+     142
+    ],
+    "pose": [
+     48
+    ],
+    "severe": [
+     49
+    ],
+    "challenges": [
+     50
+    ],
+    "existing": [
+     52
+    ],
+    "VLA": [
+     53,
+     71,
+     114,
+     129
+    ],
+    "paradigms": [
+     54,
+     130
+    ],
+    "designed": [
+     55
+    ],
+    "for": [
+     56,
+     75,
+     167
+    ],
+    "static": [
+     57
+    ],
+    "or": [
+     58
+    ],
+    "2D": [
+     59
+    ],
+    "mobile": [
+     60
+    ],
+    "bases.": [
+     61
+    ],
+    "To": [
+     62
+    ],
+    "bridge": [
+     63
+    ],
+    "this": [
+     64,
+     108
+    ],
+    "gap,": [
+     65
+    ],
+    "we": [
+     66,
+     110
+    ],
+    "propose": [
+     67
+    ],
+    "\\textbf{AIR-VLA},": [
+     68
+    ],
+    "first": [
+     70
+    ],
+    "benchmark": [
+     72
+    ],
+    "specifically": [
+     73
+    ],
+    "tailored": [
+     74,
+     139
+    ],
+    "aerial": [
+     76,
+     132,
+     141,
+     172
+    ],
+    "manipulation.": [
+     77
+    ],
+    "We": [
+     78
+    ],
+    "construct": [
+     79
+    ],
+    "physics-based": [
+     81
+    ],
+    "simulation": [
+     82
+    ],
+    "environment": [
+     83
+    ],
+    "release": [
+     85
+    ],
+    "high-quality": [
+     87
+    ],
+    "multimodal": [
+     88
+    ],
+    "dataset": [
+     89
+    ],
+    "comprising": [
+     90
+    ],
+    "3000": [
+     91
+    ],
+    "manually": [
+     92
+    ],
+    "teleoperated": [
+     93
+    ],
+    "demonstrations,": [
+     94
+    ],
+    "covering": [
+     95
+    ],
+    "base": [
+     96
+    ],
+    "manipulation,": [
+     97
+    ],
+    "object": [
+     98
+    ],
+    "\\&": [
+     99
+    ],
+    "spatial": [
+     100
+    ],
+    "understanding,": [
+     101
+    ],
+    "semantic": [
+     102
+    ],
+    "reasoning,": [
+     103
+    ],
+    "planning.": [
+     106,
+     158
+    ],
+    "Leveraging": [
+     107
+    ],
+    "platform,": [
+     109
+    ],
+    "systematically": [
+     111
+    ],
+    "evaluate": [
+     112
+    ],
+    "mainstream": [
+     113
+    ],
+    "state-of-the-art": [
+     117
+    ],
+    "VLM": [
+     118
+    ],
+    "models.": [
+     119
+    ],
+    "Our": [
+     120
+    ],
+    "experiments": [
+     121
+    ],
+    "not": [
+     122
+    ],
+    "only": [
+     123
+    ],
+    "validate": [
+     124
+    ],
+    "feasibility": [
+     126
+    ],
+    "transferring": [
+     128
+    ],
+    "systems": [
+     133
+    ],
+    "but": [
+     134
+    ],
+    "also,": [
+     135
+    ],
+    "through": [
+     136
+    ],
+    "multi-dimensional": [
+     137
+    ],
+    "metrics": [
+     138
+    ],
+    "reveal": [
+     143
+    ],
+    "capabilities": [
+     145
+    ],
+    "boundaries": [
+     147
+    ],
+    "current": [
+     149
+    ],
+    "regarding": [
+     151
+    ],
+    "mobility,": [
+     153
+    ],
+    "manipulator": [
+     154
+    ],
+    "control,": [
+     155
+    ],
+    "high-level": [
+     157
+    ],
+    "\\textbf{AIR-VLA}": [
+     159
+    ],
+    "establishes": [
+     160
+    ],
+    "standardized": [
+     162
+    ],
+    "testbed": [
+     163
+    ],
+    "data": [
+     165
+    ],
+    "foundation": [
+     166
+    ],
+    "future": [
+     168
+    ],
+    "research": [
+     169
+    ],
+    "general-purpose": [
+     171
+    ],
+    "robotics.": [
+     173
+    ],
+    "resource": [
+     175
+    ],
+    "AIR-VLA": [
+     177
+    ],
+    "will": [
+     178
+    ],
+    "be": [
+     179
+    ],
+    "available": [
+     180
+    ],
+    "at": [
+     181
+    ],
+    "https://github.com/SpencerSon2001/AIR-VLA.": [
+     182
+    ]
+   },
+   "is_paratext": false
+  },
+  {
+   "id": "https://openalex.org/W7220684408",
+   "doi": "https://doi.org/10.1109/case69030.2026.11704162",
+   "title": "Vision-Language Guided Aerial Manipulation for Autonomous UAV Grasping",
+   "publication_year": 2026,
+   "publication_date": "2026-08-01",
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5135300760",
+      "display_name": "Vuppu Venkata Sai Viswa Kiran",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I65181880",
+       "display_name": "Indian Institute of Technology Hyderabad",
+       "ror": "https://ror.org/01j4v3x97",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Vuppu Venkata Sai Viswa Kiran",
+     "raw_affiliation_strings": [
+      "Indian Institute of Technology Hyderabad"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Indian Institute of Technology Hyderabad",
+       "institution_ids": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5079170004",
+      "display_name": "Aashish Sahu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-6779-6339",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-6779-6339",
+       "https://orcid.org/0009-0000-0600-0042"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I65181880",
+       "display_name": "Indian Institute of Technology Hyderabad",
+       "ror": "https://ror.org/01j4v3x97",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aashish Sahu",
+     "raw_affiliation_strings": [
+      "Indian Institute of Technology Hyderabad"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Indian Institute of Technology Hyderabad",
+       "institution_ids": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5157733510",
+      "display_name": "Siddanth Bhogoju",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I65181880",
+       "display_name": "Indian Institute of Technology Hyderabad",
+       "ror": "https://ror.org/01j4v3x97",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Siddanth Bhogoju",
+     "raw_affiliation_strings": [
+      "Indian Institute of Technology Hyderabad"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Indian Institute of Technology Hyderabad",
+       "institution_ids": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5044837841",
+      "display_name": "R. Prasanth Kumar",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1671-752X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1671-752X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I65181880",
+       "display_name": "Indian Institute of Technology Hyderabad",
+       "ror": "https://ror.org/01j4v3x97",
+       "country_code": "IN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ],
+     "countries": [
+      "IN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "R. Prasanth Kumar",
+     "raw_affiliation_strings": [
+      "Indian Institute of Technology Hyderabad"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Indian Institute of Technology Hyderabad",
+       "institution_ids": [
+        "https://openalex.org/I65181880"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/case69030.2026.11704162",
+    "doi": "https://doi.org/10.1109/case69030.2026.11704162",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/case69030.2026.11704162",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363607892",
+     "display_name": "IEEE International Conference on Automation Science and Engineering (CASE)",
+     "issn_l": "2161-8070",
+     "issn": [
+      "2161-8070"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)",
+    "raw_type": "proceedings-article"
+   },
+   "locations": [
+    {
+     "id": "doi:10.1109/case69030.2026.11704162",
+     "doi": "https://doi.org/10.1109/case69030.2026.11704162",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1109/case69030.2026.11704162",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4363607892",
+      "display_name": "IEEE International Conference on Automation Science and Engineering (CASE)",
+      "issn_l": "2161-8070",
+      "issn": [
+       "2161-8070"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "jufo-1",
+       "norway-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+       "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "conference"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)",
+     "raw_type": "proceedings-article"
+    }
+   ],
+   "type": "conference-paper",
+   "abstract_inverted_index": {
+    "Unmanned": [
+     0
+    ],
+    "aerial": [
+     1,
+     8,
+     30,
+     61,
+     120,
+     185
+    ],
+    "vehicles": [
+     2
+    ],
+    "(UAVs)": [
+     3
+    ],
+    "equipped": [
+     4
+    ],
+    "with": [
+     5,
+     171,
+     187
+    ],
+    "manipulators": [
+     6
+    ],
+    "enable": [
+     7
+    ],
+    "interaction": [
+     9
+    ],
+    "tasks": [
+     10
+    ],
+    "such": [
+     11
+    ],
+    "as": [
+     12
+    ],
+    "object": [
+     13,
+     148
+    ],
+    "pickup": [
+     14
+    ],
+    "and": [
+     15,
+     42,
+     66,
+     82,
+     108,
+     143,
+     150,
+     166,
+     181
+    ],
+    "transport": [
+     16
+    ],
+    "in": [
+     17,
+     125,
+     140
+    ],
+    "environments": [
+     18
+    ],
+    "that": [
+     19,
+     73,
+     156
+    ],
+    "are": [
+     20,
+     99
+    ],
+    "difficult": [
+     21
+    ],
+    "for": [
+     22,
+     45,
+     93,
+     113,
+     183
+    ],
+    "ground": [
+     23
+    ],
+    "robots": [
+     24
+    ],
+    "to": [
+     25,
+     35,
+     58,
+     89,
+     127
+    ],
+    "access.": [
+     26
+    ],
+    "However,": [
+     27
+    ],
+    "reliable": [
+     28
+    ],
+    "autonomous": [
+     29
+    ],
+    "grasping": [
+     31
+    ],
+    "remains": [
+     32
+    ],
+    "challenging": [
+     33
+    ],
+    "due": [
+     34
+    ],
+    "limited": [
+     36
+    ],
+    "onboard": [
+     37,
+     79
+    ],
+    "perception,": [
+     38
+    ],
+    "dynamic": [
+     39
+    ],
+    "flight": [
+     40,
+     80
+    ],
+    "conditions,": [
+     41
+    ],
+    "the": [
+     43,
+     52,
+     157,
+     161,
+     176
+    ],
+    "need": [
+     44
+    ],
+    "precise": [
+     46
+    ],
+    "visual": [
+     47,
+     64
+    ],
+    "alignment.": [
+     48,
+     116
+    ],
+    "This": [
+     49
+    ],
+    "paper": [
+     50
+    ],
+    "investigates": [
+     51
+    ],
+    "use": [
+     53
+    ],
+    "of": [
+     54,
+     104,
+     119,
+     178
+    ],
+    "visionlanguage": [
+     55
+    ],
+    "models": [
+     56,
+     159
+    ],
+    "(VLMs)": [
+     57
+    ],
+    "guide": [
+     59
+    ],
+    "UAV-based": [
+     60
+    ],
+    "manipulation": [
+     62,
+     121,
+     186
+    ],
+    "through": [
+     63
+    ],
+    "reasoning": [
+     65
+    ],
+    "command": [
+     67
+    ],
+    "generation.": [
+     68
+    ],
+    "We": [
+     69
+    ],
+    "present": [
+     70
+    ],
+    "a": [
+     71,
+     75
+    ],
+    "system": [
+     72
+    ],
+    "integrates": [
+     74
+    ],
+    "downward-facing": [
+     76
+    ],
+    "camera,": [
+     77
+    ],
+    "an": [
+     78,
+     83
+    ],
+    "controller,": [
+     81
+    ],
+    "external": [
+     84
+    ],
+    "GPU-based": [
+     85
+    ],
+    "VLM": [
+     86
+    ],
+    "inference": [
+     87
+    ],
+    "module": [
+     88
+    ],
+    "generate": [
+     90
+    ],
+    "motion": [
+     91,
+     106
+    ],
+    "commands": [
+     92,
+     107
+    ],
+    "objectcentered": [
+     94
+    ],
+    "grasping.": [
+     95
+    ],
+    "Two": [
+     96
+    ],
+    "control": [
+     97,
+     112,
+     182
+    ],
+    "strategies": [
+     98
+    ],
+    "explored:": [
+     100
+    ],
+    "(1)": [
+     101
+    ],
+    "direct": [
+     102
+    ],
+    "prediction": [
+     103
+    ],
+    "low-level": [
+     105
+    ],
+    "(2)": [
+     109
+    ],
+    "highlevel": [
+     110
+    ],
+    "language-mediated": [
+     111
+    ],
+    "iterative": [
+     114
+    ],
+    "target": [
+     115
+    ],
+    "A": [
+     117
+    ],
+    "dataset": [
+     118
+    ],
+    "samples": [
+     122
+    ],
+    "is": [
+     123,
+     138
+    ],
+    "collected": [
+     124
+    ],
+    "simulation": [
+     126,
+     142
+    ],
+    "fine-tune": [
+     128
+    ],
+    "several": [
+     129
+    ],
+    "open-source": [
+     130
+    ],
+    "VLMs": [
+     131
+    ],
+    "using": [
+     132,
+     146
+    ],
+    "LoRAbased": [
+     133
+    ],
+    "parameter": [
+     134
+    ],
+    "adaptation.": [
+     135
+    ],
+    "The": [
+     136
+    ],
+    "approach": [
+     137
+    ],
+    "evaluated": [
+     139,
+     173
+    ],
+    "both": [
+     141
+    ],
+    "real-world": [
+     144
+    ],
+    "experiments": [
+     145
+    ],
+    "multiple": [
+     147
+    ],
+    "types": [
+     149
+    ],
+    "environmental": [
+     151
+    ],
+    "conditions.": [
+     152
+    ],
+    "Experimental": [
+     153
+    ],
+    "results": [
+     154
+    ],
+    "demonstrate": [
+     155
+    ],
+    "fine-tuned": [
+     158
+    ],
+    "achieves": [
+     160
+    ],
+    "highest": [
+     162
+    ],
+    "grasp": [
+     163
+    ],
+    "success": [
+     164
+    ],
+    "rate": [
+     165
+    ],
+    "improved": [
+     167
+    ],
+    "centering": [
+     168
+    ],
+    "accuracy": [
+     169
+    ],
+    "compared": [
+     170
+    ],
+    "other": [
+     172
+    ],
+    "models,": [
+     174
+    ],
+    "highlighting": [
+     175
+    ],
+    "potential": [
+     177
+    ],
+    "VLMguided": [
+     179
+    ],
+    "perception": [
+     180
+    ],
+    "flexible": [
+     184
+    ],
+    "UAV": [
+     188
+    ],
+    "platforms.": [
+     189
+    ]
+   },
+   "is_paratext": false
+  }
+ ],
+ "group_by": []
+}
